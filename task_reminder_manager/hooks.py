@@ -246,4 +246,12 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-
+scheduler_events = {
+    "daily": [
+        "task_reminder_manager.tasks.flag_overdue_task",
+        "task_reminder_manager.tasks.send_due_soon_reminder"
+    ]
+}
+permission_query_conditions = {
+    "Task":"task_reminder_manager.task_reminder_manager.doctype.task.task.get_permission"
+}
